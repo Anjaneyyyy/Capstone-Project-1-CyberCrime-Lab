@@ -1,7 +1,7 @@
 # Comparative Study of Forensic Tools and Slack Space Analysis
 
 **Unit 4 — Assignment 2** | Digital Forensics & Incident Response  
-**Author:** Kartik  
+**Author:** Anjaney Paliwal
 **Report:** [`Unit4_Assignment2_Kartik.pdf`](./Unit4_Assignment2_Kartik.pdf) (4 pages)
 
 ---
